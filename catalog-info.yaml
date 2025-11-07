@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "specialapp"
+  description: "sss"
+  annotations:
+    github.com/project-slug: "shubhamvjv/specialrepo"
+spec:
+  type: website
+  owner: "group:default/guests"
+  lifecycle: experimental
